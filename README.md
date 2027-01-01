@@ -1,5 +1,14 @@
 # hive-html
 
+<!-- hive-badges -->
+
+[![Clojars Project](https://img.shields.io/clojars/v/io.github.hive-agi/hive-html.svg)](https://clojars.org/io.github.hive-agi/hive-html)
+[![cljdoc](https://cljdoc.org/badge/io.github.hive-agi/hive-html)](https://cljdoc.org/d/io.github.hive-agi/hive-html/CURRENT)
+[![release](https://github.com/hive-agi/hive-html/actions/workflows/release.yml/badge.svg)](https://github.com/hive-agi/hive-html/actions/workflows/release.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+
+<!-- /hive-badges -->
+
 An HTML page as text, headings, links and metadata. JDK only: the parser
 behind it is `javax.swing.text.html.parser.ParserDelegator`, so the library
 adds nothing to a classpath but itself and `hive-dsl` for the `Result` it
